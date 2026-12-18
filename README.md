@@ -13,7 +13,7 @@ Se necesita IntelliJ IDEA o Android Studio con el plugin *Kotlin Multiplatform* 
 3. **Ordenador:** panel **Gradle** → `EntrenaSinTocar → desktopApp → Tasks → compose desktop → run`. Para la Zona RA, imprime `marcador_7.png` de forma que el cuadrado negro mida **15 cm** de lado; hace de suelo.
 4. **Tests:** panel **Gradle** → `shared → Tasks → verification → jvmTest` (o `./gradlew :shared:jvmTest`).
 
-**Sin cámara o sin micrófono** (solo para probar, no sustituye al vídeo):
+**Sin cámara o sin micrófono** (para probar):
 - **Entrenamiento:** el interruptor *Sin cámara: usar el maniquí* muestra deslizadores para la rodilla y los brazos, otro para *salir del encuadre* y botones para la **mano** (✋ palma, 👍 pulgar, ✌ victoria o ninguno).
 - **Resumen:** *Sin cámara: simular la sonrisa* muestra un deslizador de sonrisa.
 - **Zona RA (ordenador):** *Sin cámara: imagen de prueba con el marcador*, con un deslizador para la distancia.
@@ -108,14 +108,15 @@ Tests (`shared/src/commonTest`): los de los Temas 6, 7 y 8, los de `ControlEntre
 
 ## Pruebas y limitaciones
 
+- **Informe de herramientas:** `Informe_herramientas_EntrenaSinTocar_IserteTena.pdf`, con las medidas tomadas en el ordenador.
 - **Tests:** 90 pruebas en `commonTest` (Temas 6, 7 y 8, `ControlEntrenamiento` e integración de las fases 6 y 7), todas en verde con `jvmTest`.
 - **Ordenador:** probado el flujo completo con cámara web y micrófono: Inicio → Zona RA (marcador impreso) → Cambio de cámara → Entrenamiento (postura, gestos y voz) → Resumen (sonrisa).
-- **Android:** no dispongo de un móvil Android, por lo que el vídeo se ha grabado con la versión de escritorio (cámara web y micrófono reales, a 2–3 m del ordenador) y con el emulador de Android. La versión Android está implementada con las mismas herramientas de los temas (ML Kit, MediaPipe Gesture Recognizer y ARCore con SceneView) y comparte todo el `commonMain` con la de escritorio.
+- **Android:** no dispongo de un móvil Android, por lo que la app se ha probado en la versión de escritorio (cámara web y micrófono reales) y no hay vídeo en un móvil real. Se entrega, como demostración parcial, [una grabación de 2 minutos en el ordenador](https://gvaedu-my.sharepoint.com/:v:/r/personal/aliiseten2_alu_edu_gva_es/_layouts/15/stream.aspx?id=%2Fpersonal%2Faliiseten2_alu_edu_gva_es%2FDocuments%2F2CURSO%2FDI%2FDI_EntrenaSinTocar_demo_IserteTena.mp4&share=cQp0sQDBLawiR6p-VHVhitdlEgUD9Skr0wif-hLx_OUV6j9hCw) con la webcam y el micrófono reales (voz, gestos de palma y pulgar, encuadre y panel de medidas); no cubre todas las filas del mapa de órdenes. La versión Android está implementada con las mismas herramientas de los temas (ML Kit, MediaPipe Gesture Recognizer y ARCore con SceneView) y comparte todo el `commonMain` con la de escritorio.
 - **Zona RA:** en el ordenador se muestra con el marcador ArUco impreso (`marcador_7.png` a 15 cm), que hace de suelo, como en el ejemplo del Tema 8. La distancia se calcula con `solvePnP` y una cámara sin calibrar, así que tiene un error aproximado del 20 %.
 
 ## Qué ha hecho cada miembro
 
-Práctica realizada **de forma individual** por **Alicia Iserte Tena**: informe de herramientas, diseño en Figma, proyecto KMP (Android y ordenador), voz, postura, gestos y sonrisa, Zona RA, integración en `ControlEntrenamiento`, tests y vídeo.
+Práctica realizada **de forma individual** por **Alicia Iserte Tena**: informe de herramientas, diseño en Figma, proyecto KMP (Android y ordenador), voz, postura, gestos y sonrisa, Zona RA e integración en `ControlEntrenamiento` y tests.
 
 ## Base y licencias
 
