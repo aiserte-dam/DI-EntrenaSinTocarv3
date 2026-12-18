@@ -106,6 +106,13 @@ Están en `Ejercicios.kt`, en el objeto `Umbrales`. Se han calibrado con los án
 
 Tests (`shared/src/commonTest`): los de los Temas 6, 7 y 8, los de `ControlEntrenamiento` y los de integración de las fases 6 y 7 (`IntegracionTest.kt`).
 
+## Pruebas y limitaciones
+
+- **Tests:** 90 pruebas en `commonTest` (Temas 6, 7 y 8, `ControlEntrenamiento` e integración de las fases 6 y 7), todas en verde con `jvmTest`.
+- **Ordenador:** probado el flujo completo con cámara web y micrófono: Inicio → Zona RA (marcador impreso) → Cambio de cámara → Entrenamiento (postura, gestos y voz) → Resumen (sonrisa).
+- **Android:** no dispongo de un móvil Android, por lo que el vídeo se ha grabado con la versión de escritorio (cámara web y micrófono reales, a 2–3 m del ordenador) y con el emulador de Android. La versión Android está implementada con las mismas herramientas de los temas (ML Kit, MediaPipe Gesture Recognizer y ARCore con SceneView) y comparte todo el `commonMain` con la de escritorio.
+- **Zona RA:** en el ordenador se muestra con el marcador ArUco impreso (`marcador_7.png` a 15 cm), que hace de suelo, como en el ejemplo del Tema 8. La distancia se calcula con `solvePnP` y una cámara sin calibrar, así que tiene un error aproximado del 20 %.
+
 ## Qué ha hecho cada miembro
 
 Práctica realizada **de forma individual** por **Alicia Iserte Tena**: informe de herramientas, diseño en Figma, proyecto KMP (Android y ordenador), voz, postura, gestos y sonrisa, Zona RA, integración en `ControlEntrenamiento`, tests y vídeo.
